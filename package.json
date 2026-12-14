@@ -1,0 +1,14 @@
+{
+  "name": "tiantian-namecheck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "甜甜的繁體中文遊戲社群暱稱檢查工具",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
